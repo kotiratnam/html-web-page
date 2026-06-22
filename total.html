@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>elements,empty elements,nested elements,block elements,inline elements</h1>
+    <p>html element</p>
+    <br><hr>
+    <div><h2>nested elements</h2></div>
+    <p>block element</p>
+    <span>inline <b>element</b> <a href="#">link</a></span>
+    <hr>
+    <h1>Attributes</h1>
+    <h2>Common Attributes</h2>
+    <p id="msg" class="note" style="color:blue;" title="Greeting Message" lang="en">Hello World</p>
+
+    <p hidden>
+    This paragraph is hidden.
+    </p>
+    <h2>Element Specific Attributes</h2>
+    <a href="https://www.example.com" target="_blank">link</a>
+    <img src="./raajasaab.jpg" alt="Sample Image" width="50" height="50">
+    <h1>Headings and Paragraphs</h1>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+    <p>This is a paragraph of text. It can contain multiple sentences and provides information to the reader.</p>
+    <br>
+    <hr>
+    <h1>Text Formatting tags</h1>
+    <p><b>Bold Text</b></p>
+    <p><i>Italic Text</i></p>
+    <p><u>Underlined Text</u></p>
+    <p><s>Strikethrough Text</s></p>
+    <p><sub>Subscript Text</sub></p>
+    <p><sup>Superscript Text</sup></p>
+    <p><mark>Highlighted Text</mark></p
+    <! -- This is a comment -->
+    <hr>
+    <h1>Links</h1>
+    <!-- Internal Link -->
+    <a href="resturent.html">About</a>
+
+    <!-- External Link -->
+    <a href="https://www.google.com">Google</a>
+
+    <!-- Email Link -->
+    <a href="mailto:test@gmail.com">Email Me</a>
+
+    <!-- Bookmark Link -->
+    <a href="#section1">Go to Section 1</a>
+
+    <h2 id="section1">Section 1</h2>
+    <hr>
+    <h1>Lists</h1>
+    <ol type="A">
+        <li>HTML</li>
+        <li>CSS</li>
+    </ol>
+
+    <ul type="square">
+        <li>Tea</li>
+        <li>Coffee</li>
+    </ul>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+    <hr>
+    <h1>Tables</h1>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <td rowspan="2">Row 1, Cell 1,Row 2, Cell 1</td>
+            <td>Row 1, Cell 2</td>
+            <td>Row 1, Cell 3</td>
+        </tr>
+        <tr>
+            <td colspan="2">Row 2, Cell 2,Row 3, Cell 3</td>
+        </tr>
+        <tr>
+            <td>Row 3, Cell 1</td>
+            <td>Row 3, Cell 2</td>
+            <td>Row 3, Cell 3</td>
+            
+        </tr>
+    </table>
+    <hr>
+    <form>
+
+    Name:
+    <input type="text"><br><br>
+
+    Password:
+    <input type="password"><br><br>
+
+    Email:
+    <input type="email"><br><br>
+
+    Age:
+    <input type="number"><br><br>
+
+    Date of Birth:
+    <input type="date"><br><br>
+
+    Gender:
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <br><br>
+
+    Skills:
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> JavaScript
+    <br><br>
+
+    Upload Photo:
+    <input type="file"><br><br>
+
+    Choose Color:
+    <input type="color"><br><br>
+
+    Experience:
+    <input type="range"><br><br>
+
+    Website:
+    <input type="url"><br><br>
+
+    Phone:
+    <input type="tel"><br><br>
+
+    Search:
+    <input type="search"><br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+</form>
+<hr>
+<h1>Media Elements</h1>
+<audio controls>
+    <source src="audio-file.mp3" type="audio/mp3">
+</audio>
+<video width="200" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+<hr>
+
+<h1>Website Help Center</h1>
+
+<!-- FAQ Section -->
+<section>
+
+<h2>Frequently Asked Questions (FAQ)</h2>
+
+<details>
+    <summary>What is HTML?</summary>
+    <p>
+        HTML stands for HyperText Markup Language.
+        It is used to create the structure of web pages.
+    </p>
+</details>
+
+<details>
+    <summary>What is CSS?</summary>
+    <p>
+        CSS is used to add styles and designs to HTML pages.
+    </p>
+</details>
+
+<details>
+    <summary>How can I contact support?</summary>
+    <p>
+        You can contact us using the information provided below.
+    </p>
+</details>
+
+<details>
+    <summary>Do you provide online courses?</summary>
+    <p>
+        Yes, we provide web development courses.
+    </p>
+</details>
+
+</section>
+
+
+<!-- Contact Information Section -->
+<section>
+
+<h2>Contact Information</h2>
+
+<p>
+    <b>Name:</b> ABC Web Solutions
+</p>
+
+<p>
+    <b>Address:</b> 123 Main Street, Hyderabad, India
+</p>
+
+<p>
+    <b>Phone:</b>
+    <a href="tel:+919876543210">
+        +91 9876543210
+    </a>
+</p>
+
+<p>
+    <b>Email:</b>
+    <a href="mailto:info@example.com">
+        info@example.com
+    </a>
+</p>
+
+<p>
+    <b>Website:</b>
+    <a href="https://www.example.com">
+        www.example.com
+    </a>
+</p>
+
+</section>
+
+
+<!-- Contact Form -->
+<section>
+
+<h2>Send Us a Message</h2>
+
+<form>
+
+<label>Name:</label>
+<input type="text" name="name">
+<br><br>
+
+<label>Email:</label>
+<input type="email" name="email">
+<br><br>
+
+<label>Message:</label>
+<br>
+<textarea rows="5" cols="30"></textarea>
+<br><br>
+
+<input type="submit" value="Send">
+
+</form>
+
+</section>
+
+</body>
+</html>
